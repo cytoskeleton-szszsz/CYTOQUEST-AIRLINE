@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYTOQUEST AIRLINES</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PAGE 1: LANDING PAGE -->
+    <section id="home" class="page active">
+
+        <div class="landing-content">
+            <p class="welcome-label">WELCOME, EXPLORER!</p>
+
+            <h1>CYTOQUEST AIRLINES</h1>
+
+            <p class="tagline">EXPLORE • DISCOVER • LEARN</p>
+
+            <div class="cell-illustration">
+                <!-- We can add our science illustration here later -->
+                <div class="cell-circle">
+                    <span>✦</span>
+                </div>
+            </div>
+
+            <button onclick="startJourney()">START JOURNEY</button>
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 2: PASSPORT CREATION -->
+    <section id="passport-page" class="page">
+
+        <div class="page-heading">
+            <p class="small-label">YOUR TRAVEL DOCUMENT</p>
+            <h2>CREATE YOUR PASSPORT</h2>
+            <p>Every explorer needs a passport before takeoff!</p>
+        </div>
+
+        <div class="passport-card">
+
+            <!-- LEFT SIDE: PHOTO -->
+            <div class="passport-photo-side">
+                <h3>EXPLORER PHOTO</h3>
+
+                <div class="photo-preview">
+                    <img id="photo-preview" src="" alt="Your uploaded photo">
+                    <span id="photo-placeholder">YOUR PHOTO</span>
+                </div>
+
+                <label for="photo-upload" class="upload-label">
+                    ADD FILE
+                </label>
+
+                <input
+                    type="file"
+                    id="photo-upload"
+                    accept="image/*"
+                >
+            </div>
+
+
+            <!-- RIGHT SIDE: PERSONAL DETAILS -->
+            <div class="passport-details-side">
+
+                <h3>PERSONAL INFORMATION</h3>
+
+                <label for="passenger-name">Full Name</label>
+                <input type="text" id="passenger-name" placeholder="Enter your name">
+
+                <label for="student-number">Student Number</label>
+                <input type="text" id="student-number" placeholder="Enter student number">
+
+                <label for="birthday">Birthday</label>
+                <input type="date" id="birthday">
+
+                <label for="issue-date">Date of Issue</label>
+                <input type="date" id="issue-date">
+
+                <div class="passport-stamps">
+                    <div class="stamp-box">STAMP 01</div>
+                    <div class="stamp-box">STAMP 02</div>
+                    <div class="stamp-box">STAMP 03</div>
+                    <div class="stamp-box">STAMP 04</div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="passport-instruction">
+            Complete all four discovery stations to collect all your stamps!
+        </p>
+
+        <button onclick="createPassport()">CREATE PASSPORT</button>
+
+    </section>
+
+
+    <!-- PAGE 3: BOARDING PASS -->
+    <section id="boarding-page" class="page">
+
+        <div class="page-heading">
+            <p class="small-label">FLIGHT CONFIRMED</p>
+            <h2>YOUR BOARDING PASS</h2>
+        </div>
+
+        <div class="boarding-pass">
+
+            <div class="boarding-header">
+                <h2>CYTOQUEST AIRLINES</h2>
+                <p>BOARDING PASS</p>
+            </div>
+
+            <div class="boarding-route">
+                <div>
+                    <span>FROM</span>
+                    <h2>CELL AIRPORT</h2>
+                </div>
+
+                <span class="plane-symbol">✈</span>
+
+                <div>
+                    <span>DESTINATION</span>
+                    <h2>CYTOVILLE</h2>
+                </div>
+            </div>
+
+            <div class="boarding-details">
+
+                <div>
+                    <span>PASSENGER</span>
+                    <h3 id="boarding-name">EXPLORER</h3>
+                </div>
+
+                <div>
+                    <span>FLIGHT</span>
+                    <h3>CYTO-001</h3>
+                </div>
+
+                <div>
+                    <span>GATE</span>
+                    <h3>01</h3>
+                </div>
+
+                <div>
+                    <span>BOARDING</span>
+                    <h3>FOUR DISCOVERY STATIONS</h3>
+                </div>
+
+            </div>
+
+            <p class="boarding-footer">
+                NEXT STOP: THE WORLD OF CYTOSKELETONS
+            </p>
+
+        </div>
+
+        <button onclick="enterStations()">PROCEED TO TERMINAL</button>
+    
+    </section>
+
+
+    <!-- PAGE 4: DISCOVERY TERMINAL -->
+     
+    <section id="stations-page" class="page">
+
+        <div class="page-heading">
+            <p class="small-label">WELCOME TO CYTOVILLE</p>
+            <h2>DISCOVERY TERMINAL</h2>
+            <p>Choose your next destination.</p>
+        </div>
+
+        <div class="station-container">
+
+            <div class="station-card">
+                <span class="station-number">STATION 01</span>
+                <h3>ACTIN AVENUE</h3>
+                <p>The Great Word Scramble</p>
+                <button onclick="openStation(1)">ENTER STATION</button>
+            </div>
+
+            <div class="station-card">
+                <span class="station-number">STATION 02</span>
+                <h3>MICROTUBULE MISSION</h3>
+                <p>Name That Structure!</p>
+                <button onclick="openStation(2)">ENTER STATION</button>
+            </div>
+
+            <div class="station-card">
+                <span class="station-number">STATION 03</span>
+                <h3>FILAMENT CONNECTION</h3>
+                <p>The Matching Challenge</p>
+                <button onclick="openStation(3)">ENTER STATION</button>
+            </div>
+
+            <div class="station-card">
+                <span class="station-number">STATION 04</span>
+                <h3>MOTILITY MEMOIRS</h3>
+                <p>A Traveler's Reflection</p>
+                <button onclick="openStation(4)">ENTER STATION</button>
+            </div>
+
+        </div>
+        
+<div class="live-passport">
+
+    <div class="live-passport-header">
+        <h2>CYTOQUEST AIRLINES</h2>
+        <p>CYTOSKELETON DISCOVERY PASSPORT</p>
+    </div>
+
+    <div class="live-passport-details">
+        <div>
+            <p>EXPLORER NAME</p>
+            <h3 id="live-passport-name">YOUR NAME</h3>
+        </div>
+
+        <div>
+            <p>FLIGHT</p>
+            <h3>CYTO-001</h3>
+        </div>
+    </div>
+
+    <div class="passport-stamp-section">
+        <h3>OFFICIAL STATION STAMPS</h3>
+
+        <div class="live-stamps">
+            <div class="stamp-slot">
+                <p>STAMP 01</p>
+                <img id="progress-stamp-1"
+                     src="images/stamp-actin.png"
+                     alt="Actin Stamp">
+                     <p class="station-score" id="progress-score-1">SCORE: --/10</p>
+            </div>
+
+            <div class="stamp-slot">
+                <p>STAMP 02</p>
+                <img id="progress-stamp-2"
+                     src="images/stamp-micro.png"
+                     alt="Microtubule Stamp">
+                     <p class="station-score" id="progress-score-2">SCORE: --/10</p>
+            </div>
+
+            <div class="stamp-slot">
+                <p>STAMP 03</p>
+                <img id="progress-stamp-3"
+                     src="images/stamp-fila.png"
+                     alt="Filament Stamp">
+                     <p class="station-score" id="progress-score-3">SCORE: --/10</p>
+            </div>
+
+            <div class="stamp-slot">
+                <p>STAMP 04</p>
+                <img id="progress-stamp-4"
+                     src="images/stamp-moti.png"
+                     alt="Motility Stamp">
+            </div>
+        </div>
+    </div>
+
+    <p id="passport-progress">0 / 4 STAMPS COLLECTED</p>
+
+    <p class="passport-footer">
+        CYTOSKELETON DISCOVERY TOUR • EXPLORER EDITION
+    </p>
+
+</div>
+
+<button id="proceed-button"
+        onclick="proceedToFinish()"
+        style="display: none;">
+    PROCEED
+</button>
+
+        <p class="terminal-note">
+            Visit all four stations to complete your Cytoskeleton Discovery Tour!
+        </p>
+
+    </section>
+
+
+    <!-- PAGE 5: ACTIVITY PAGE -->
+    <section id="activity-page" class="page">
+
+        <div class="page-heading">
+            <p class="small-label" id="activity-station-number">STATION 01</p>
+            <h2 id="activity-title">ACTIN AVENUE</h2>
+            <p id="activity-subtitle">The Great Word Scramble</p>
+        </div>
+
+        <div class="activity-instructions">
+            <h3>BEFORE YOU BEGIN</h3>
+            <p id="activity-instructions-text">
+                Read the instructions carefully before answering the activity.
+            </p>
+        </div>
+
+        <div id="activity-content" class="activity-content">
+            <!-- JavaScript will display the selected activity here -->
+        </div>
+
+        <div id="activity-feedback"></div>
+
+        <button id="submit-activity" onclick="submitActivity()">
+            SUBMIT ACTIVITY
+        </button>
+
+        <button id="back-to-terminal" onclick="enterStations()">
+            BACK TO TERMINAL
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 6: COMPLETION MESSAGE -->
+    <section id="finish-page" class="page">
+
+        <div class="finish-content">
+
+            <p class="small-label">MISSION ACCOMPLISHED</p>
+
+            <h1>CONGRATULATIONS, EXPLORER!</h1>
+
+            <div class="finish-symbol">✦</div>
+
+            <h2>YOU HAVE COMPLETED THE CYTOSKELETON DISCOVERY TOUR!</h2>
+
+            <p>
+                Thank you for joining us on this scientific journey.
+                We hope you discovered something new about the cytoskeleton
+                and its important role in the cell.
+            </p>
+
+            <p class="reporter-message">
+                From your reporters, thank you for flying with
+                CYTOQUEST AIRLINES!
+            </p>
+
+            <button onclick="showPassport()">VIEW COMPLETED PASSPORT</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 7: COMPLETED PASSPORT -->
+    <section id="completed-passport-page" class="page">
+
+        <div class="page-heading">
+            <p class="small-label">YOUR JOURNEY IS COMPLETE</p>
+            <h2>COMPLETED EXPLORER PASSPORT</h2>
+            <p>All four stations have been visited!</p>
+        </div>
+
+        <div id="final-passport" class="final-passport">
+
+            <div class="final-passport-header">
+                <h2>CYTOQUEST AIRLINES</h2>
+                <p>CYTOSKELETON DISCOVERY PASSPORT</p>
+            </div>
+
+            <div class="final-passport-body">
+
+                <div class="final-photo">
+                    <img id="final-photo" src="" alt="Explorer photo">
+                </div>
+
+                <div class="final-details">
+                    <p>EXPLORER NAME</p>
+                    <h3 id="final-name">EXPLORER</h3>
+
+                    <p>STUDENT NUMBER</p>
+                    <h3 id="final-student-number">---</h3>
+
+                    <p>BIRTHDAY</p>
+                    <h3 id="final-birthday">---</h3>
+
+                    <p>DATE OF ISSUE</p>
+                    <h3 id="final-issue-date">---</h3>
+                </div>
+
+            </div>
+
+            <div class="final-stamps">
+                <img id="stamp-1" src="images/stamp-actin.png" alt="Actin Avenue Stamp">
+                <img id="stamp-2" src="images/stamp-micro.png" alt="Microtubule Mission Stamp">
+                <img id="stamp-3" src="images/stamp-fila.png" alt="Filament Connection Stamp">
+                <img id="stamp-4" src="images/stamp-moti.png" alt="Motility Memoirs Stamp">
+            </div>
+            <div class="final-scores">
+     <h3>EXPLORER'S ACTIVITY SCORES</h3>
+        <p id="final-score-1">Actin Avenue: --/10</p>
+        <p id="final-score-2">Microtubule Mission: --/10</p>
+        <p id="final-score-3">Filament Connection: --/10</p>
+</div>
+            <p class="passport-complete">
+                ✦ CYTOSKELETON TOUR COMPLETED ✦
+            </p>
+
+        </div>
+
+        <div class="download-buttons">
+    <button onclick="downloadPassportJPG()">DOWNLOAD JPG</button>
+    <button onclick="downloadPassportPDF()">DOWNLOAD PDF</button>
+</div>
+        <button onclick="showPage('stations-page')">BACK TO TERMINAL</button>
+
+    </section>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,848 @@
+/* =================================
+   CYTOQUEST AIRLINES
+   MAIN THEME
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #071B16;
+    color: #F1FFF7;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    padding: 40px 6%;
+    text-align: center;
+}
+
+.page.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1 {
+    color: #9AE6C2;
+    font-size: clamp(32px, 5vw, 55px);
+    letter-spacing: 3px;
+}
+
+h2 {
+    color: #9AE6C2;
+    letter-spacing: 2px;
+}
+
+button {
+    padding: 14px 28px;
+    margin: 12px;
+    background-color: #20A477;
+    color: white;
+    border: 1px solid #9AE6C2;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #9AE6C2;
+    color: #071B16;
+    transform: translateY(-2px);
+}
+
+input {
+    font-family: Arial, sans-serif;
+}
+
+
+/* =================================
+   LANDING PAGE
+================================= */
+
+#home {
+    background:
+        radial-gradient(circle at center, #164B38 0%, #071B16 70%);
+}
+
+.landing-content {
+    width: 100%;
+}
+
+.welcome-label {
+    color: #9AE6C2;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+#home h1 {
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: #C2D8CE;
+    letter-spacing: 5px;
+    font-size: 15px;
+}
+
+.cell-illustration {
+    margin: 35px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cell-circle {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #9AE6C2;
+    border-radius: 50%;
+    background: radial-gradient(circle, #20A477, #103D2E);
+    box-shadow: 0 0 35px #20A477;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    color: #F1FFF7;
+}
+
+#home button {
+    font-family: "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* =================================
+   PAGE HEADINGS
+================================= */
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.small-label {
+    color: #68C99E;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+
+/* =================================
+   PASSPORT CREATION
+================================= */
+
+.passport-card {
+    display: flex;
+    width: 100%;
+    max-width: 850px;
+    min-height: 380px;
+    background-color: #E5F0E8;
+    color: #103D2E;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 10px 30px #00000055;
+}
+
+.passport-photo-side {
+    width: 40%;
+    padding: 30px 20px;
+    background-color: #103D2E;
+    color: white;
+    text-align: center;
+}
+
+.passport-photo-side h3,
+.passport-details-side h3 {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.photo-preview {
+    width: 190px;
+    height: 240px;
+    margin: 20px auto;
+    border: 2px dashed #9AE6C2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #071B16;
+    color: #9AE6C2;
+    font-size: 12px;
+}
+
+.photo-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+#photo-upload {
+    display: none;
+}
+
+.upload-label {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #20A477;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.passport-details-side {
+    width: 65%;
+    padding: 30px;
+}
+
+.passport-details-side label {
+    display: block;
+    margin-top: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.passport-details-side input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #A5BFAF;
+    border-radius: 5px;
+    background-color: white;
+    color: #103D2E;
+}
+
+.passport-stamps {
+    display: flex;
+    gap: 8px;
+    margin-top: 22px;
+}
+
+.stamp-box {
+    flex: 1;
+    padding: 12px 4px;
+    border: 2px dashed #668C78;
+    color: #668C78;
+    font-size: 10px;
+    text-align: center;
+}
+
+.passport-instruction {
+    color: #C2D8CE;
+    margin-top: 20px;
+}
+
+
+/* =================================
+   BOARDING PASS
+================================= */
+
+.boarding-pass {
+    width: 100%;
+    max-width: 750px;
+    padding: 30px;
+    background-color: #E5F0E8;
+    color: #103D2E;
+    border-radius: 12px;
+    text-align: left;
+    border-left: 8px solid #20A477;
+    box-shadow: 0 10px 30px #00000055;
+}
+
+.boarding-header {
+    text-align: center;
+    border-bottom: 2px dashed #668C78;
+    padding-bottom: 15px;
+}
+
+.boarding-header h2 {
+    color: #103D2E;
+    margin-bottom: 5px;
+}
+
+.boarding-header p {
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.boarding-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 0;
+    border-bottom: 2px dashed #668C78;
+}
+
+.boarding-route span,
+.boarding-details span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #668C78;
+}
+
+.boarding-route h2 {
+    color: #103D2E;
+    font-size: 19px;
+}
+
+.plane-symbol {
+    font-size: 30px;
+    color: #20A477;
+}
+
+.boarding-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 25px 0;
+}
+
+.boarding-details h3 {
+    font-size: 15px;
+    margin-top: 7px;
+}
+
+.boarding-footer {
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+
+/* =================================
+   DISCOVERY TERMINAL
+================================= */
+
+.station-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    width: 100%;
+    max-width: 1200px;
+    align-items: stretch;
+}
+
+.station-card {
+    display: flex;
+    flex-direction: column;
+    padding: 25px 15px;
+    background: linear-gradient(145deg, #164B38, #103D2E);
+    border: 1px solid #287D5B;
+    border-radius: 10px;
+    min-width: 0;
+    transition: 0.3s;
+}
+
+.station-card:hover {
+    transform: translateY(-7px);
+    border-color: #9AE6C2;
+    box-shadow: 0 8px 25px #20A47733;
+}
+
+.station-number {
+    color: #9AE6C2;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.station-card h3 {
+    color: #F1FFF7;
+    font-size: 17px;
+    margin: 20px 0 10px;
+}
+
+.station-card p {
+    color: #C2D8CE;
+    font-size: 13px;
+    min-height: 35px;
+    flex-grow: 1;
+}
+
+.station-card button {
+    width: 100%;
+    margin: 10px 0 0;
+    padding: 12px 5px;
+    font-size: 11px;
+}
+
+.terminal-note {
+    margin-top: 30px;
+    color: #9AE6C2;
+}
+
+
+/* =================================
+   ACTIVITY PAGE
+================================= */
+
+.activity-instructions,
+.activity-content {
+    width: 100%;
+    max-width: 800px;
+    padding: 25px;
+    margin: 12px auto;
+    border: 1px solid #287D5B;
+    background-color: #103D2E;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.activity-instructions h3 {
+    color: #9AE6C2;
+    letter-spacing: 2px;
+}
+
+.activity-content input,
+.activity-content textarea,
+.activity-content select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #668C78;
+    border-radius: 5px;
+}
+
+#activity-feedback {
+    color: #9AE6C2;
+    font-weight: bold;
+    margin: 15px;
+}
+
+
+/* =================================
+   COMPLETION PAGE
+================================= */
+
+.finish-content {
+    max-width: 700px;
+}
+
+.finish-content h1 {
+    font-size: 38px;
+}
+
+.finish-content p {
+    color: #C2D8CE;
+    line-height: 1.8;
+}
+
+.finish-symbol {
+    font-size: 65px;
+    color: #9AE6C2;
+    margin: 25px;
+}
+
+.reporter-message {
+    color: #9AE6C2 !important;
+    font-weight: bold;
+}
+
+
+/* =================================
+   FINAL PASSPORT
+================================= */
+
+.final-passport {
+    width: 100%;
+    max-width: 750px;
+    padding: 25px;
+    background-color: #E5F0E8;
+    color: #103D2E;
+    border-radius: 12px;
+    border: 5px double #668C78;
+}
+
+.final-passport-header {
+    border-bottom: 2px dashed #668C78;
+    padding-bottom: 15px;
+}
+
+.final-passport-header h2 {
+    color: #103D2E;
+    margin-bottom: 5px;
+}
+
+.final-passport-header p {
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.final-passport-body {
+    display: flex;
+    gap: 25px;
+    padding: 25px 0;
+    text-align: left;
+}
+
+.final-photo {
+    width: 130px;
+    height: 150px;
+    border: 2px solid #668C78;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.final-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.final-details p {
+    color: #668C78;
+    font-size: 10px;
+    margin: 8px 0 3px;
+    letter-spacing: 1px;
+}
+
+.final-details h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.final-stamps {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 15px 0;
+    flex-wrap: wrap;
+}
+
+.ink-stamp {
+    width: 105px;
+    height: 85px;
+    border: 3px double #287D5B;
+    border-radius: 50%;
+    color: #287D5B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+    font-size: 10px;
+    transform: rotate(-8deg);
+    opacity: 0.8;
+}
+
+.passport-complete {
+    margin-top: 15px;
+    padding: 12px;
+    border-top: 2px dashed #668C78;
+    color: #287D5B;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+    .station-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .page {
+        padding: 30px 5%;
+    }
+
+    .passport-card {
+        flex-direction: column;
+    }
+
+    .passport-photo-side,
+    .passport-details-side {
+        width: 100%;
+    }
+
+    .station-container {
+        grid-template-columns: 1fr;
+    }
+
+    .boarding-route h2 {
+        font-size: 14px;
+    }
+
+    .boarding-pass {
+        padding: 20px;
+    }
+
+    .final-passport-body {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .final-details {
+        width: 100%;
+    }
+
+    .passport-stamps {
+        flex-wrap: wrap;
+    }
+
+    .stamp-box {
+        min-width: 40%;
+    }
+}
+
+.final-stamps img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    display: none;
+}
+
+.live-passport {
+    width: 100%;
+    max-width: 850px;
+    margin: 45px auto 20px;
+    padding: 30px;
+    background: #EAF5EC;
+    color: #123B2D;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.live-stamps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.live-stamps img {
+    width: 100%;
+    max-width: 130px;
+    height: 130px;
+    object-fit: contain;
+    display: block;
+    opacity: 1;
+}
+
+@media (max-width: 600px) {
+    .live-stamps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.live-passport {
+    width: 100%;
+    max-width: 850px;
+    margin: 45px auto 20px;
+    padding: 30px;
+    background: #EAF5EC;
+    color: #123B2D;
+    border: 5px double #A4B99F;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.live-passport-header {
+    border-bottom: 2px solid #9BB9A3;
+    padding-bottom: 15px;
+}
+
+.live-passport-header h2 {
+    letter-spacing: 3px;
+}
+
+.live-passport-details {
+    display: flex;
+    justify-content: space-around;
+    text-align: left;
+    padding: 20px 0;
+    gap: 15px;
+}
+
+.passport-stamp-section {
+    border-top: 1px dashed #789783;
+    padding-top: 15px;
+}
+
+.live-stamps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.stamp-slot {
+    border: 1px dashed #789783;
+    padding: 10px;
+    min-width: 0;
+}
+
+.stamp-slot p {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.stamp-slot img {
+    width: 100%;
+    max-width: 120px;
+    height: 110px;
+    object-fit: contain;
+    opacity: 0.15;
+    filter: grayscale(1);
+    transition: 0.3s;
+}
+
+.stamp-slot img.earned {
+    opacity: 1;
+    filter: none;
+}
+
+.passport-footer {
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .live-stamps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .live-passport-details {
+        flex-direction: column;
+    }
+}
+
+
+#progress-stamp-1,
+#progress-stamp-2,
+#progress-stamp-3,
+#progress-stamp-4 {
+    display: none;
+}
+
+#progress-stamp-1.earned,
+#progress-stamp-2.earned,
+#progress-stamp-3.earned,
+#progress-stamp-4.earned {
+    display: block;
+    opacity: 1;
+    filter: none;
+}
+
+#proceed-button {
+    display: none;
+    margin: 25px auto;
+    padding: 14px 35px;
+    background: #A8D5BA;
+    color: #103D2E;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#proceed-button:hover {
+    background: #C2E8D0;
+}
+
+.download-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px auto;
+}
+
+.download-buttons button {
+    min-width: 150px;
+}
+
+/* ACTIVITY SCORES ON PASSPORT */
+
+.station-score {
+    font-size: 10px;
+    font-weight: bold;
+    color: #103D2E;
+    margin-top: 6px;
+    text-align: center;
+}
+
+.final-scores {
+    margin-top: 20px;
+    padding: 12px;
+    border-top: 2px solid #103D2E;
+    text-align: center;
+    color: #103D2E;
+}
+
+.final-scores h3 {
+    font-size: 13px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.final-scores p {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+/* STATION 2 ANSWER BANK */
+
+.answer-bank {
+    background: #E5F0E8;
+    border: 2px solid #103D2E;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.answer-bank h3 {
+    color: #103D2E;
+    font-size: 16px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.answer-bank-words {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.answer-bank-words span {
+    background: #103D2E;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
